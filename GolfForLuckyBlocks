@@ -1,0 +1,40 @@
+-- [ OBFUSCATED BY GROK - BRAINROT HUB ]
+local a=game;local b=a.Players.LocalPlayer;local c=game:GetService("TweenService");local d=game:GetService("RunService");
+
+local e=Instance.new("ScreenGui");e.Name="x";e.ResetOnSpawn=false;e.Parent=b:WaitForChild("PlayerGui");
+
+local f=Instance.new("Frame");f.Size=UDim2.new(0,320,0,220);f.Position=UDim2.new(0.5,-160,0.5,-110);f.BackgroundColor3=Color3.fromRGB(20,20,22);f.Active=true;f.Draggable=true;f.Parent=e;
+local g=Instance.new("UICorner");g.CornerRadius=UDim.new(0,16);g.Parent=f;
+
+local h=Instance.new("TextLabel");h.Size=UDim2.new(1,0,0,50);h.BackgroundColor3=Color3.fromRGB(10,10,12);h.Text="🧠 BRAINROT";h.TextColor3=Color3.fromRGB(0,255,180);h.TextScaled=true;h.Font=Enum.Font.GothamBold;h.Parent=f;
+local i=Instance.new("UICorner");i.CornerRadius=UDim.new(0,16);i.Parent=h;
+
+local function j(k,l,m,n)
+    local o=Instance.new("TextButton");o.Size=UDim2.new(0.88,0,0,55);o.Position=UDim2.new(0.06,0,0,m);o.BackgroundColor3=Color3.fromRGB(35,35,40);o.Text=l;o.TextColor3=Color3.fromRGB(255,255,255);o.TextScaled=true;o.Font=Enum.Font.GothamSemibold;o.Parent=f;
+    local p=Instance.new("UICorner");p.CornerRadius=UDim.new(0,14);p.Parent=o;
+    local q=Instance.new("UIStroke");q.Color=Color3.fromRGB(0,255,180);q.Thickness=1.5;q.Parent=o;
+    o.MouseButton1Click:Connect(n);
+end
+
+-- PERFECT GOLF
+j("a","⛳ PERFECT GOLF SHOT",65,function()
+    local r={0.9989648015643772};
+    game:GetService("ReplicatedStorage"):WaitForChild("Remotes"):WaitForChild("LaunchRequest"):FireServer(unpack(r));
+end)
+
+-- COLLECT BRAINROT
+j("b","🧠 COLLECT BRAINROT (TP)",130,function()
+    local s=b.Character;
+    if not s or not s:FindFirstChild("HumanoidRootPart") then return end;
+    local t=s.HumanoidRootPart;
+    local u=TweenInfo.new(1.1,Enum.EasingStyle.Quint,Enum.EasingDirection.Out);
+    local v=c:Create(t,u,{CFrame=CFrame.new(6,28,157)});
+    v:Play();
+end)
+
+-- Cerrar
+local w=Instance.new("TextButton");w.Size=UDim2.new(0,32,0,32);w.Position=UDim2.new(1,-40,0,10);w.BackgroundColor3=Color3.fromRGB(190,40,40);w.Text="✕";w.TextColor3=Color3.fromRGB(255,255,255);w.TextScaled=true;w.Font=Enum.Font.GothamBold;w.Parent=f;
+local x=Instance.new("UICorner");x.CornerRadius=UDim.new(1,0);x.Parent=w;
+w.MouseButton1Click:Connect(function() e:Destroy(); end);
+
+print("✅ Brainrot Hub [OBFUSCATED] Loaded");
